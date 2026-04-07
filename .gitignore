@@ -1,0 +1,6 @@
+# MacOS
+.DS_Store
+
+# Data files (do not track sensitive info or user reviews in Git)
+php/data/admin.json
+php/data/reviews.json
